@@ -1,0 +1,12 @@
+Alex;Ranked;won;25;GAME-101
+Daniel;Casual;lost;8;GAME-102
+Max;Ranked;won;30;GAME-103
+Alex;Casual;lost;12;GAME-104
+David;Ranked;won;22;GAME-105
+Daniel;Ranked;lost;5;GAME-106
+Max;Casual;won;18;GAME-107
+David;Casual;lost;10;GAME-108
+Yerbol;Ranked;won;35;GAME-109
+Yerbol;Ranked;won;35;GAME-105
+Yerbol;Ranked;win;25;GAME-100
+Alex;Ranked;lose;25;GAME-109

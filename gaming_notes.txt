@@ -1,0 +1,3 @@
+CS2;FPS;competitive shooter
+Phasmophobia;Horror;cooperative horror
+Minecraft;Sandbox;creative survival

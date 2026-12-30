@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Alex",
+        "category": "Ranked",
+        "status": "won",
+        "value": 25.0,
+        "code": "GAME-101"
+    },
+    {
+        "name": "Daniel",
+        "category": "Casual",
+        "status": "lost",
+        "value": 8.0,
+        "code": "GAME-102"
+    },
+    {
+        "name": "Max",
+        "category": "Ranked",
+        "status": "won",
+        "value": 30.0,
+        "code": "GAME-103"
+    },
+    {
+        "name": "Alex",
+        "category": "Casual",
+        "status": "lost",
+        "value": 12.0,
+        "code": "GAME-104"
+    },
+    {
+        "name": "David",
+        "category": "Ranked",
+        "status": "won",
+        "value": 22.0,
+        "code": "GAME-105"
+    },
+    {
+        "name": "Daniel",
+        "category": "Ranked",
+        "status": "lost",
+        "value": 5.0,
+        "code": "GAME-106"
+    },
+    {
+        "name": "Max",
+        "category": "Casual",
+        "status": "won",
+        "value": 18.0,
+        "code": "GAME-107"
+    },
+    {
+        "name": "David",
+        "category": "Casual",
+        "status": "lost",
+        "value": 10.0,
+        "code": "GAME-108"
+    },
+    {
+        "name": "Yerbol",
+        "category": "Ranked",
+        "status": "won",
+        "value": 35.0,
+        "code": "GAME-109"
+    },
+    {
+        "name": "Yerbol",
+        "category": "Ranked",
+        "status": "won",
+        "value": 35.0,
+        "code": "GAME-105"
+    }
+]

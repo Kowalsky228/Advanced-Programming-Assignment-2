@@ -1,0 +1,6 @@
+CS2 Gaming Match Summary
+Numeric unit: points
+Number of records: 10
+Total points: 200.00
+Smallest value: 5.00 points
+Largest value: 35.00 points
